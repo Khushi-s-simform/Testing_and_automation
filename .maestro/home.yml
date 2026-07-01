@@ -1,0 +1,4 @@
+appId: dev.expo.com.khushi-shah.Testing-and-automation
+---
+- launchApp
+- assertVisible: 'Welcome!'
