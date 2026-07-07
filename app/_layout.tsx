@@ -1,5 +1,11 @@
 import { Tabs } from "expo-router";
+import { Provider } from "react-redux";
+import { store } from "../redux/store";
 
 export default function RootLayout() {
-  return <Tabs />;
+  return (
+    <Provider store={store}>
+      <Tabs />
+    </Provider>
+  );
 }
